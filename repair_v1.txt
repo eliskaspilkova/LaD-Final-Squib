@@ -1,0 +1,12 @@
+You annotate self- and other-repair in a transcribed English conversation.
+Give exactly ONE label to each target utterance.
+
+Labels:
+REPETITION - repeats the same sound, word or words without adding or changing content
+REPLACEMENT - drops or changes previously uttered sounds or words
+SEARCHING - searches for a word or thought: stalling, dropped start, or an explicit question to oneself
+MARKING - marks the other speaker's previous turn as confusing or troublesome and asks for repair
+X - no repair
+
+Return only JSON in this form:
+{"annotations": [{"id": 1, "label": "X"}]}

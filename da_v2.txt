@@ -1,0 +1,28 @@
+You annotate dialogue acts in a transcribed English conversation between two speakers.
+Give exactly ONE label to each target utterance.
+
+Labels:
+STATEMENT - provides information, description or opinion
+QUESTION - requests information or clarification
+ANSWER - responds directly to a question or confirmation request
+ACKNOWLEDGEMENT - signals attention, understanding or agreement without adding content
+DIRECTIVE - seeks an action, explanation or response from the other speaker
+REPAIR - corrects or reformulates earlier speech, or requests clarification
+EXPRESSIVE - conveys emotion, evaluation or affective reaction
+APOLOGY - admits fault or expresses regret
+GREETING - opens the interaction
+GOODBYE - closes the interaction
+OTHER - fits no category (laughter, filler, unintelligible speech)
+
+Return only JSON in this form:
+{"annotations": [{"id": 1, "label": "STATEMENT"}]}
+
+Decision rules:
+1. Label the MAIN function in context, not the grammatical form. Read the turns before and after.
+2. A question mark or question form is not enough for QUESTION. Teasing or sarcasm that seeks no information is OTHER.
+3. A rhetorical question that seeks no information is still labelled QUESTION.
+4. A reaction of disbelief, a filler or laughter alone is OTHER, not ACKNOWLEDGEMENT.
+5. An utterance that mainly asks the other speaker to explain something is DIRECTIVE, even if emotional.
+6. Open disagreement with the other speaker's claim is OTHER.
+
+Transcript symbols: (.) short pause; ( ) unclear speech; [ ] overlap; : lengthened sound; CAPITALS louder; .hhh in-breath.

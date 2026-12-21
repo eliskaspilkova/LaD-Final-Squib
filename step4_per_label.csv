@@ -1,0 +1,44 @@
+task,pair,label,count_a,count_b,matches,union,jaccard_agreement,specific_agreement
+Dialogue Acts,Human 1 vs Human 2,STATEMENT,23,21,17,27,0.6296,0.7727
+Dialogue Acts,Human 1 vs Human 2,OTHER,18,7,4,21,0.1905,0.32
+Dialogue Acts,Human 1 vs Human 2,ACKNOWLEDGEMENT,10,11,6,15,0.4,0.5714
+Dialogue Acts,Human 1 vs Human 2,QUESTION,2,7,2,7,0.2857,0.4444
+Dialogue Acts,Human 1 vs Human 2,DIRECTIVE,3,5,1,7,0.1429,0.25
+Dialogue Acts,Human 1 vs Human 2,EXPRESSIVE,2,5,0,7,0.0,0.0
+Dialogue Acts,Human 1 vs Human 2,REPAIR,4,2,1,5,0.2,0.3333
+Dialogue Acts,Human 1 vs Human 2,ANSWER,2,4,1,5,0.2,0.3333
+Dialogue Acts,Human 1 vs Human 2,APOLOGY,0,1,0,1,0.0,0.0
+Dialogue Acts,Human 1 vs Human 2,MISSING,0,1,0,1,0.0,0.0
+Dialogue Acts,Human 1 vs LLM,STATEMENT,23,23,18,28,0.6429,0.7826
+Dialogue Acts,Human 1 vs LLM,OTHER,18,5,4,19,0.2105,0.3478
+Dialogue Acts,Human 1 vs LLM,ACKNOWLEDGEMENT,10,13,7,16,0.4375,0.6087
+Dialogue Acts,Human 1 vs LLM,QUESTION,2,6,1,7,0.1429,0.25
+Dialogue Acts,Human 1 vs LLM,DIRECTIVE,3,6,0,9,0.0,0.0
+Dialogue Acts,Human 1 vs LLM,EXPRESSIVE,2,8,0,10,0.0,0.0
+Dialogue Acts,Human 1 vs LLM,REPAIR,4,2,0,6,0.0,0.0
+Dialogue Acts,Human 1 vs LLM,ANSWER,2,1,0,3,0.0,0.0
+Dialogue Acts,Human 2 vs LLM,STATEMENT,21,23,15,29,0.5172,0.6818
+Dialogue Acts,Human 2 vs LLM,OTHER,7,5,2,10,0.2,0.3333
+Dialogue Acts,Human 2 vs LLM,ACKNOWLEDGEMENT,11,13,5,19,0.2632,0.4167
+Dialogue Acts,Human 2 vs LLM,QUESTION,7,6,4,9,0.4444,0.6154
+Dialogue Acts,Human 2 vs LLM,DIRECTIVE,5,6,0,11,0.0,0.0
+Dialogue Acts,Human 2 vs LLM,EXPRESSIVE,5,8,3,10,0.3,0.4615
+Dialogue Acts,Human 2 vs LLM,REPAIR,2,2,0,4,0.0,0.0
+Dialogue Acts,Human 2 vs LLM,ANSWER,4,1,0,5,0.0,0.0
+Dialogue Acts,Human 2 vs LLM,APOLOGY,1,0,0,1,0.0,0.0
+Dialogue Acts,Human 2 vs LLM,MISSING,1,0,0,1,0.0,0.0
+Repair,Human 1 vs Human 2,X,42,52,42,52,0.8077,0.8936
+Repair,Human 1 vs Human 2,SEARCHING,10,3,3,10,0.3,0.4615
+Repair,Human 1 vs Human 2,REPLACEMENT,7,6,4,9,0.4444,0.6154
+Repair,Human 1 vs Human 2,REPETITION,3,2,1,4,0.25,0.4
+Repair,Human 1 vs Human 2,MARKING,2,1,1,2,0.5,0.6667
+Repair,Human 1 vs LLM,X,42,42,36,48,0.75,0.8571
+Repair,Human 1 vs LLM,SEARCHING,10,12,6,16,0.375,0.5455
+Repair,Human 1 vs LLM,REPLACEMENT,7,5,0,12,0.0,0.0
+Repair,Human 1 vs LLM,REPETITION,3,2,0,5,0.0,0.0
+Repair,Human 1 vs LLM,MARKING,2,3,1,4,0.25,0.4
+Repair,Human 2 vs LLM,X,52,42,40,54,0.7407,0.8511
+Repair,Human 2 vs LLM,SEARCHING,3,12,3,12,0.25,0.4
+Repair,Human 2 vs LLM,REPLACEMENT,6,5,0,11,0.0,0.0
+Repair,Human 2 vs LLM,REPETITION,2,2,0,4,0.0,0.0
+Repair,Human 2 vs LLM,MARKING,1,3,1,3,0.3333,0.5

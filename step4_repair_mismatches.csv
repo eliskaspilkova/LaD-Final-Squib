@@ -1,0 +1,25 @@
+id,speaker,start,text,h1,h2,llm
+3,Ella,12.628,I (.) I th↑ought I can never do that (.) you know .hhh,REPETITION,REPETITION,SEARCHING
+7,Eddie,33.163,°like° the pins conspiracy that [is] (transpiring) against you,X,X,REPLACEMENT
+9,Ella,37.354,EXACTLY  (.) exactly.,X,X,REPETITION
+10,Ella,40.855,but e:hm yeah! you were hitting so many stri:kes a↑?,X,X,SEARCHING
+12,Eddie,47.93,"(so) it's the first ehm time. that I Actually tried to play it, to play bowling",REPLACEMENT,REPLACEMENT,X
+17,Eddie,68.478,yeah at some point I (.) my goal switched from stRiking .hhh to: help you hit a strike,REPLACEMENT,REPLACEMENT,SEARCHING
+19,Ella,77.516,[s#to:p#],SEARCHING,X,X
+21,Ella,84.128,[true!] that's not true (.),REPLACEMENT,REPETITION,MARKING
+22,Eddie,86.343,I mean,SEARCHING,X,X
+23,Ella,86.782,I don't recall any of that what's you saying right now,MARKING,REPLACEMENT,SEARCHING
+25,Ella,90.348,[(none of) happened],X,X,REPLACEMENT
+27,Eddie,94.435,"did one of the bowling ball fall on your head? (.) did you slip on the bowling alley and just like, .hhh",SEARCHING,X,SEARCHING
+29,Ella,101.195,you think you are funny right now ha?,X,X,MARKING
+32,Ella,106.743,#whateve:r:#,X,X,REPETITION
+34,Eddie,109.165,I also I wouldnt ehm (.) go to bowling if ehm we were not completely locked into that reservation,SEARCHING,X,SEARCHING
+35,Ella,117.539,um (.) true yeah,SEARCHING,X,X
+39,Eddie,122.14,(like what) the one and (that were) just like a side quest,REPLACEMENT,X,SEARCHING
+48,Eddie,138.817,I suck at bowling I'm never gonna play it again.,REPETITION,X,REPLACEMENT
+49,Ella,142.9,"eh but (,) one more t↑ime or (.) but",SEARCHING,REPLACEMENT,SEARCHING
+52,Eddie,150.337,"other things can make them happy too you know, can find some other activity",REPLACEMENT,X,X
+56,Eddie,165.278,would like some uhmm,SEARCHING,X,REPLACEMENT
+61,Eddie,170.32,Actually that can be fun I've heard it's really fun,REPLACEMENT,REPLACEMENT,X
+62,Ella,173.246,.hhh it's rEAlly difficult like you (.) if you don't know how to play golf then (.) you gonna struggle,REPLACEMENT,REPLACEMENT,SEARCHING
+63,Eddie,179.116,(  ) teach (.) even though I don't know how to play it (.) I will teach,REPETITION,X,REPLACEMENT

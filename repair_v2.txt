@@ -1,0 +1,23 @@
+You annotate self- and other-repair in a transcribed English conversation.
+Give exactly ONE label to each target utterance.
+
+Labels:
+REPETITION - repeats the same sound, word or words without adding or changing content
+REPLACEMENT - drops or changes previously uttered sounds or words
+SEARCHING - searches for a word or thought: stalling, dropped start, or an explicit question to oneself
+MARKING - marks the other speaker's previous turn as confusing or troublesome and asks for repair
+X - no repair
+
+Return only JSON in this form:
+{"annotations": [{"id": 1, "label": "X"}]}
+
+Decision rules:
+1. A filler (uhm, ehm) standing alone is X.
+2. If several labels fit, use this priority: SEARCHING > REPLACEMENT > REPETITION.
+3. SEARCHING: a retrieval signal (umm, lengthening, "what is it called") followed, or about to be followed, by new content.
+4. REPETITION: the second version has identical words. REPLACEMENT: it uses different or rebuilt words.
+5. A short pause alone is not a retrieval signal.
+6. If you cannot decide whether any repair occurs, label X.
+7. Use only the transcript. Do not guess from knowledge about the speakers.
+
+Transcript symbols: (.) short pause; ( ) unclear speech; [ ] overlap; : lengthened sound; CAPITALS louder; .hhh in-breath.

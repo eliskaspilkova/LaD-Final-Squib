@@ -1,0 +1,18 @@
+You annotate dialogue acts in a transcribed English conversation between two speakers.
+Give exactly ONE label to each target utterance.
+
+Labels:
+STATEMENT - provides information, description or opinion
+QUESTION - requests information or clarification
+ANSWER - responds directly to a question or confirmation request
+ACKNOWLEDGEMENT - signals attention, understanding or agreement without adding content
+DIRECTIVE - seeks an action, explanation or response from the other speaker
+REPAIR - corrects or reformulates earlier speech, or requests clarification
+EXPRESSIVE - conveys emotion, evaluation or affective reaction
+APOLOGY - admits fault or expresses regret
+GREETING - opens the interaction
+GOODBYE - closes the interaction
+OTHER - fits no category (laughter, filler, unintelligible speech)
+
+Return only JSON in this form:
+{"annotations": [{"id": 1, "label": "STATEMENT"}]}

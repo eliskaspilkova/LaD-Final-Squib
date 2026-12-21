@@ -1,0 +1,65 @@
+id,speaker,start,text,h1,llm,h2
+1,Eddie,1.558,well honestly I'm more interested to know how does it feel (.) for you to f↑inally hit the strike for the first time ever,DIRECTIVE,QUESTION,DIRECTIVE
+2,Ella,8.2,that was GOO:D not gonna lie (.) was goo:d,ANSWER,EXPRESSIVE,EXPRESSIVE
+3,Ella,12.628,I (.) I th↑ought I can never do that (.) you know .hhh,STATEMENT,STATEMENT,STATEMENT
+4,Ella,16.732,"is like I, I, I felt like the umm (.) umm (.) I felt like it's the the line is cursed because (.) everytime it was a perfect hit and (.) the pins the two or one [pin] were still there (.) you know what I mean",STATEMENT,STATEMENT,STATEMENT
+5,Eddie,29.168,[(yeah)],ACKNOWLEDGEMENT,ACKNOWLEDGEMENT,ACKNOWLEDGEMENT
+6,Eddie,31.383,yea:h,ACKNOWLEDGEMENT,ACKNOWLEDGEMENT,ACKNOWLEDGEMENT
+7,Eddie,33.163,°like° the pins conspiracy that [is] (transpiring) against you,STATEMENT,DIRECTIVE,STATEMENT
+8,Ella,35.18,[(      )],OTHER,OTHER,OTHER
+9,Ella,37.354,EXACTLY  (.) exactly.,EXPRESSIVE,STATEMENT,ACKNOWLEDGEMENT
+10,Ella,40.855,but e:hm yeah! you were hitting so many stri:kes a↑?,DIRECTIVE,QUESTION,QUESTION
+11,Ella,44.305,maybe you made a pack (.) with the (.) °pins°,STATEMENT,DIRECTIVE,QUESTION
+12,Eddie,47.93,"(so) it's the first ehm time. that I Actually tried to play it, to play bowling",STATEMENT,STATEMENT,ANSWER
+13,Ella,53.956,uhm,OTHER,ACKNOWLEDGEMENT,ACKNOWLEDGEMENT
+14,Eddie,55.1,(and) I (.) thought that I will totally suck at it,STATEMENT,STATEMENT,STATEMENT
+15,Ella,60.541,YEAH!,ACKNOWLEDGEMENT,EXPRESSIVE,ACKNOWLEDGEMENT
+16,Ella,60.863,"yeah! That's what you, that's what you said, you .hhh you um you not very good at it and then here we go (.) you are just st↑riking and st↑rinking and st↑riking",STATEMENT,STATEMENT,STATEMENT
+17,Eddie,68.478,yeah at some point I (.) my goal switched from stRiking .hhh to: help you hit a strike,STATEMENT,STATEMENT,STATEMENT
+18,Eddie,76.462,just to make you feel better [because like you kno:w] your eyes were so bubbly and you were feeling so bad and (        ),STATEMENT,STATEMENT,STATEMENT
+19,Ella,77.516,[s#to:p#],EXPRESSIVE,ACKNOWLEDGEMENT,DIRECTIVE
+20,Eddie,84.123,[umm],ACKNOWLEDGEMENT,ACKNOWLEDGEMENT,OTHER
+21,Ella,84.128,[true!] that's not true (.),OTHER,REPAIR,STATEMENT
+22,Eddie,86.343,I mean,OTHER,ACKNOWLEDGEMENT,OTHER
+23,Ella,86.782,I don't recall any of that what's you saying right now,REPAIR,STATEMENT,STATEMENT
+24,Eddie,90.211,[(dementia) or something] babe?,OTHER,STATEMENT,QUESTION
+25,Ella,90.348,[(none of) happened],STATEMENT,STATEMENT,STATEMENT
+26,Ella,93.585,ha: ha: ha:,OTHER,EXPRESSIVE,EXPRESSIVE
+27,Eddie,94.435,"did one of the bowling ball fall on your head? (.) did you slip on the bowling alley and just like, .hhh",OTHER,QUESTION,QUESTION
+28,Ella,100.971,yeah,ACKNOWLEDGEMENT,ANSWER,ACKNOWLEDGEMENT
+29,Ella,101.195,you think you are funny right now ha?,QUESTION,DIRECTIVE,QUESTION
+30,Eddie,102.745,°ha ha°,OTHER,EXPRESSIVE,EXPRESSIVE
+31,Ella,103.209,ha #ho ho ho#,OTHER,EXPRESSIVE,EXPRESSIVE
+32,Ella,106.743,#whateve:r:#,OTHER,OTHER,ACKNOWLEDGEMENT
+33,Eddie,108.489,ye:ah,ACKNOWLEDGEMENT,ACKNOWLEDGEMENT,ACKNOWLEDGEMENT
+34,Eddie,109.165,I also I wouldnt ehm (.) go to bowling if ehm we were not completely locked into that reservation,STATEMENT,STATEMENT,STATEMENT
+35,Ella,117.539,um (.) true yeah,ACKNOWLEDGEMENT,ACKNOWLEDGEMENT,ACKNOWLEDGEMENT
+36,Eddie,119.286,but hey [(that's the)],OTHER,STATEMENT,OTHER
+37,Ella,119.853,[the] only reason why you went,STATEMENT,QUESTION,STATEMENT
+38,Ella,121.458,y↑eah,ACKNOWLEDGEMENT,ACKNOWLEDGEMENT,DIRECTIVE
+39,Eddie,122.14,(like what) the one and (that were) just like a side quest,STATEMENT,STATEMENT,ANSWER
+40,Ella,125.56,BUT like our friends are waiting for us to go next ti:me [when they] feel better,STATEMENT,STATEMENT,STATEMENT
+41,Eddie,128.814,[ehm],OTHER,OTHER,OTHER
+42,Ella,129.757,yes!,STATEMENT,ACKNOWLEDGEMENT,REPAIR
+43,Eddie,130.782,oh no,OTHER,EXPRESSIVE,APOLOGY
+44,Ella,131.373,ye:ah,DIRECTIVE,ACKNOWLEDGEMENT,EXPRESSIVE
+45,Eddie,132.056,(we're) not going babe,REPAIR,DIRECTIVE,STATEMENT
+46,Ella,134.243,[(     )] to find an excuse,STATEMENT,STATEMENT,STATEMENT
+47,Eddie,134.258,[(I suck at bowling)],STATEMENT,EXPRESSIVE,STATEMENT
+48,Eddie,138.817,I suck at bowling I'm never gonna play it again.,STATEMENT,STATEMENT,STATEMENT
+49,Ella,142.9,"eh but (,) one more t↑ime or (.) but",OTHER,QUESTION,QUESTION
+50,Ella,147.049,I mean it's gonna make them h↑appy,STATEMENT,STATEMENT,STATEMENT
+51,Eddie,150.116,yeah,OTHER,ACKNOWLEDGEMENT,ACKNOWLEDGEMENT
+52,Eddie,150.337,"other things can make them happy too you know, can find some other activity",REPAIR,DIRECTIVE,STATEMENT
+53,Eddie,154.285,maybe go out to like ehm a:n .hhh what is that like what is it called like not the amusement park but th#e:# playground,STATEMENT,STATEMENT,DIRECTIVE
+54,Ella,163.203,playground [what's that?],QUESTION,QUESTION,QUESTION
+55,Eddie,163.886,[uhm],ACKNOWLEDGEMENT,OTHER,EXPRESSIVE
+56,Eddie,165.278,would like some uhmm,ANSWER,REPAIR,OTHER
+57,Ella,166.869,(we) can try minigolf,STATEMENT,STATEMENT,DIRECTIVE
+58,Eddie,168.59,no,OTHER,DIRECTIVE,ANSWER
+59,Ella,169.268,oh,OTHER,EXPRESSIVE,ACKNOWLEDGEMENT
+60,Ella,169.915,(  ),OTHER,OTHER,ACKNOWLEDGEMENT
+61,Eddie,170.32,Actually that can be fun I've heard it's really fun,REPAIR,STATEMENT,REPAIR
+62,Ella,173.246,.hhh it's rEAlly difficult like you (.) if you don't know how to play golf then (.) you gonna struggle,STATEMENT,STATEMENT,STATEMENT
+63,Eddie,179.116,(  ) teach (.) even though I don't know how to play it (.) I will teach,STATEMENT,STATEMENT,STATEMENT
+64,Ella,183.398,(  ),OTHER,ACKNOWLEDGEMENT,MISSING

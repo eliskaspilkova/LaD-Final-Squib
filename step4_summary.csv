@@ -1,0 +1,7 @@
+task,pair,n,matches,mismatches,raw_agreement,cohen_kappa,holle_rein_kappa,kappa_ipf,band
+Dialogue Acts,Human 1 vs Human 2,64,32,32,0.5,0.3835,0.3753,0.4444,fair
+Dialogue Acts,Human 1 vs LLM,64,30,34,0.4688,0.3388,0.3263,0.3929,fair
+Dialogue Acts,Human 2 vs LLM,64,29,35,0.4531,0.3243,0.3225,0.4056,fair
+Repair,Human 1 vs Human 2,64,51,13,0.7969,0.5459,0.5362,0.7461,moderate
+Repair,Human 1 vs LLM,64,43,21,0.6719,0.3792,0.3785,0.5898,fair
+Repair,Human 2 vs LLM,64,44,20,0.6875,0.304,0.2859,0.6094,fair

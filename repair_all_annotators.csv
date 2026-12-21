@@ -1,0 +1,65 @@
+id,speaker,start,text,h1,h2,llm
+1,Eddie,1.558,well honestly I'm more interested to know how does it feel (.) for you to f↑inally hit the strike for the first time ever,X,X,X
+2,Ella,8.2,that was GOO:D not gonna lie (.) was goo:d,X,X,X
+3,Ella,12.628,I (.) I th↑ought I can never do that (.) you know .hhh,REPETITION,REPETITION,SEARCHING
+4,Ella,16.732,"is like I, I, I felt like the umm (.) umm (.) I felt like it's the the line is cursed because (.) everytime it was a perfect hit and (.) the pins the two or one [pin] were still there (.) you know what I mean",SEARCHING,SEARCHING,SEARCHING
+5,Eddie,29.168,[(yeah)],X,X,X
+6,Eddie,31.383,yea:h,X,X,X
+7,Eddie,33.163,°like° the pins conspiracy that [is] (transpiring) against you,X,X,REPLACEMENT
+8,Ella,35.18,[(      )],X,X,X
+9,Ella,37.354,EXACTLY  (.) exactly.,X,X,REPETITION
+10,Ella,40.855,but e:hm yeah! you were hitting so many stri:kes a↑?,X,X,SEARCHING
+11,Ella,44.305,maybe you made a pack (.) with the (.) °pins°,X,X,X
+12,Eddie,47.93,"(so) it's the first ehm time. that I Actually tried to play it, to play bowling",REPLACEMENT,REPLACEMENT,X
+13,Ella,53.956,uhm,X,X,X
+14,Eddie,55.1,(and) I (.) thought that I will totally suck at it,X,X,X
+15,Ella,60.541,YEAH!,X,X,X
+16,Ella,60.863,"yeah! That's what you, that's what you said, you .hhh you um you not very good at it and then here we go (.) you are just st↑riking and st↑rinking and st↑riking",SEARCHING,SEARCHING,SEARCHING
+17,Eddie,68.478,yeah at some point I (.) my goal switched from stRiking .hhh to: help you hit a strike,REPLACEMENT,REPLACEMENT,SEARCHING
+18,Eddie,76.462,just to make you feel better [because like you kno:w] your eyes were so bubbly and you were feeling so bad and (        ),X,X,X
+19,Ella,77.516,[s#to:p#],SEARCHING,X,X
+20,Eddie,84.123,[umm],X,X,X
+21,Ella,84.128,[true!] that's not true (.),REPLACEMENT,REPETITION,MARKING
+22,Eddie,86.343,I mean,SEARCHING,X,X
+23,Ella,86.782,I don't recall any of that what's you saying right now,MARKING,REPLACEMENT,SEARCHING
+24,Eddie,90.211,[(dementia) or something] babe?,X,X,X
+25,Ella,90.348,[(none of) happened],X,X,REPLACEMENT
+26,Ella,93.585,ha: ha: ha:,X,X,X
+27,Eddie,94.435,"did one of the bowling ball fall on your head? (.) did you slip on the bowling alley and just like, .hhh",SEARCHING,X,SEARCHING
+28,Ella,100.971,yeah,X,X,X
+29,Ella,101.195,you think you are funny right now ha?,X,X,MARKING
+30,Eddie,102.745,°ha ha°,X,X,X
+31,Ella,103.209,ha #ho ho ho#,X,X,X
+32,Ella,106.743,#whateve:r:#,X,X,REPETITION
+33,Eddie,108.489,ye:ah,X,X,X
+34,Eddie,109.165,I also I wouldnt ehm (.) go to bowling if ehm we were not completely locked into that reservation,SEARCHING,X,SEARCHING
+35,Ella,117.539,um (.) true yeah,SEARCHING,X,X
+36,Eddie,119.286,but hey [(that's the)],X,X,X
+37,Ella,119.853,[the] only reason why you went,X,X,X
+38,Ella,121.458,y↑eah,X,X,X
+39,Eddie,122.14,(like what) the one and (that were) just like a side quest,REPLACEMENT,X,SEARCHING
+40,Ella,125.56,BUT like our friends are waiting for us to go next ti:me [when they] feel better,X,X,X
+41,Eddie,128.814,[ehm],X,X,X
+42,Ella,129.757,yes!,X,X,X
+43,Eddie,130.782,oh no,X,X,X
+44,Ella,131.373,ye:ah,X,X,X
+45,Eddie,132.056,(we're) not going babe,X,X,X
+46,Ella,134.243,[(     )] to find an excuse,X,X,X
+47,Eddie,134.258,[(I suck at bowling)],X,X,X
+48,Eddie,138.817,I suck at bowling I'm never gonna play it again.,REPETITION,X,REPLACEMENT
+49,Ella,142.9,"eh but (,) one more t↑ime or (.) but",SEARCHING,REPLACEMENT,SEARCHING
+50,Ella,147.049,I mean it's gonna make them h↑appy,X,X,X
+51,Eddie,150.116,yeah,X,X,X
+52,Eddie,150.337,"other things can make them happy too you know, can find some other activity",REPLACEMENT,X,X
+53,Eddie,154.285,maybe go out to like ehm a:n .hhh what is that like what is it called like not the amusement park but th#e:# playground,SEARCHING,SEARCHING,SEARCHING
+54,Ella,163.203,playground [what's that?],MARKING,MARKING,MARKING
+55,Eddie,163.886,[uhm],X,X,X
+56,Eddie,165.278,would like some uhmm,SEARCHING,X,REPLACEMENT
+57,Ella,166.869,(we) can try minigolf,X,X,X
+58,Eddie,168.59,no,X,X,X
+59,Ella,169.268,oh,X,X,X
+60,Ella,169.915,(  ),X,X,X
+61,Eddie,170.32,Actually that can be fun I've heard it's really fun,REPLACEMENT,REPLACEMENT,X
+62,Ella,173.246,.hhh it's rEAlly difficult like you (.) if you don't know how to play golf then (.) you gonna struggle,REPLACEMENT,REPLACEMENT,SEARCHING
+63,Eddie,179.116,(  ) teach (.) even though I don't know how to play it (.) I will teach,REPETITION,X,REPLACEMENT
+64,Ella,183.398,(  ),X,X,X

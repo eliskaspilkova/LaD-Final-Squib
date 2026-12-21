@@ -1,0 +1,15 @@
+run,model,task,prompt,temperature,seed,n,accuracy,kappa,invalid
+da_da_v1_t0.2_s1_092339,llama3-8b-Q4_K_M,da,da_v1.txt,0.2,1,64,0.531,0.396,1
+da_da_v2_t0.2_s1_092732,llama3-8b-Q4_K_M,da,da_v2.txt,0.2,1,64,0.391,0.227,2
+da_da_v3_t0.2_s1_093145,llama3-8b-Q4_K_M,da,da_v3.txt,0.2,1,64,0.5,0.366,0
+da_da_v3_t0.8_s1_094110,llama3-8b-Q4_K_M,da,da_v3.txt,0.8,1,64,0.469,0.333,4
+repair_repair_v1_t0.2_s1_094424,llama3-8b-Q4_K_M,repair,repair_v1.txt,0.2,1,64,0.422,0.173,5
+repair_repair_v2_t0.2_s1_094743,llama3-8b-Q4_K_M,repair,repair_v2.txt,0.2,1,64,0.547,0.264,5
+repair_repair_v3_t0.2_s1_095133,llama3-8b-Q4_K_M,repair,repair_v3.txt,0.2,1,64,0.75,0.477,0
+repair_repair_v3_t0.8_s1_095512,llama3-8b-Q4_K_M,repair,repair_v3.txt,0.8,1,64,0.688,0.374,0
+da_da_v3_t0.2_s1_095943,local-model,da,da_v3.txt,0.2,1,64,0.5,0.362,0
+da_da_v3_t0.2_s2_100320,local-model,da,da_v3.txt,0.2,2,64,0.5,0.37,0
+da_da_v3_t0.2_s3_100654,local-model,da,da_v3.txt,0.2,3,64,0.531,0.404,0
+repair_repair_v3_t0.8_s1_101013,local-model,repair,repair_v3.txt,0.8,1,64,0.688,0.374,0
+repair_repair_v3_t0.8_s2_101335,local-model,repair,repair_v3.txt,0.8,2,64,0.656,0.328,1
+repair_repair_v3_t0.8_s3_101654,local-model,repair,repair_v3.txt,0.8,3,64,0.719,0.413,1
