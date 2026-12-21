@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<METATRANSCRIPT
+    xmlns="http://www.mpi.nl/IMDI/Schema/IMDI"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    Date="2026-12-21"
+    FormatId="IMDI 3.0"
+    Originator="Eliska Spilkova"
+    Type="SESSION"
+    Version="3"
+    xsi:schemaLocation="http://www.mpi.nl/IMDI/Schema/IMDI http://www.mpi.nl/IMDI/Schema/IMDI_3.0.xsd">
+  <Session>
+    <Name>Bowling Story</Name>
+    <Title>Conversation between Ella and Eddie</Title>
+    <Date>2026-11-04</Date>
+    <Description LanguageId="ISO639-3:eng">Final Squib</Description>
+    <MDGroup>
+      <Location>
+        <Country>Netherlands</Country>
+        <City>Amsterdam</City>
+      </Location>
+      <Content>
+        <Genre>Discourse</Genre>
+        <SubGenre>Conversation</SubGenre>
+        <Modalities>speech</Modalities>
+        <Languages>
+          <Language>
+            <Id>ISO639-3:eng</Id>
+            <Name>English</Name>
+            <Dominant>true</Dominant>
+            <Description LanguageId="ISO639-3:eng">Final Squib</Description>
+          </Language>
+        </Languages>
+        <Description LanguageId="ISO639-3:eng">Final Squib</Description>
+      </Content>
+      <Actors>
+        <Actor>
+          <Role>Speaker</Role>
+          <Name>Ella</Name>
+          <Code>ELL</Code>
+          <Age>Approximately 26</Age>
+          <Sex>Female</Sex>
+          <Anonymized>true</Anonymized>
+          <Description LanguageId="ISO639-3:eng">Final Squib</Description>
+        </Actor>
+        <Actor>
+          <Role>Speaker</Role>
+          <Name>Eddie</Name>
+          <Code>EDD</Code>
+          <Age>Approximately 29</Age>
+          <Sex>Male</Sex>
+          <Anonymized>true</Anonymized>
+          <Description LanguageId="ISO639-3:eng">Final Squib</Description>
+        </Actor>
+      </Actors>
+    </MDGroup>
+    <Resources>
+      <WrittenResource>
+        <ResourceLink>A2dialogueactsoriginalcleaned.eaf</ResourceLink>
+        <Date>2026-11-26</Date>
+        <Type>Annotation</Type>
+        <Format>text/x-eaf+xml</Format>
+        <Description LanguageId="ISO639-3:eng">Final Squib</Description>
+      </WrittenResource>
+      <WrittenResource>
+        <ResourceLink>A2dialogueactspartnercleaned.eaf</ResourceLink>
+        <Date>2026-11-26</Date>
+        <Type>Annotation</Type>
+        <Format>text/x-eaf+xml</Format>
+        <Description LanguageId="ISO639-3:eng">Final Squib</Description>
+      </WrittenResource>
+      <WrittenResource>
+        <ResourceLink>A2dialogueactsoriginalcleaned.txt</ResourceLink>
+        <Date>2026-12-01</Date>
+        <Type>Annotation Export</Type>
+        <Format>text/plain</Format>
+        <Description LanguageId="ISO639-3:eng">Final Squib</Description>
+      </WrittenResource>
+      <WrittenResource>
+        <ResourceLink>A2dialogueactspartnercleaned.txt</ResourceLink>
+        <Date>2026-12-01</Date>
+        <Type>Annotation Export</Type>
+        <Format>text/plain</Format>
+        <Description LanguageId="ISO639-3:eng">Final Squib</Description>
+      </WrittenResource>
+      <WrittenResource>
+        <ResourceLink>A2repairoriginal.txt</ResourceLink>
+        <Date>2026-12-01</Date>
+        <Type>Annotation Export</Type>
+        <Format>text/plain</Format>
+        <Description LanguageId="ISO639-3:eng">Final Squib</Description>
+      </WrittenResource>
+      <WrittenResource>
+        <ResourceLink>A2repairpartner.txt</ResourceLink>
+        <Date>2026-12-01</Date>
+        <Type>Annotation Export</Type>
+        <Format>text/plain</Format>
+        <Description LanguageId="ISO639-3:eng">Final Squib</Description>
+      </WrittenResource>
+      <WrittenResource>
+        <ResourceLink>results/step4_summary.csv</ResourceLink>
+        <Date>2026-12-01</Date>
+        <Type>Evaluation Output</Type>
+        <Format>text/csv</Format>
+        <Description LanguageId="ISO639-3:eng">Final Squib</Description>
+      </WrittenResource>
+      <WrittenResource>
+        <ResourceLink>runs/da_da_v3_t0.2_s1_095943.csv, runs/da_da_v3_t0.2_s2_100320.csv, runs/da_da_v3_t0.2_s3_100654.csv</ResourceLink>
+        <Date>2026-12-21</Date>
+        <Type>LLM Annotation</Type>
+        <Format>text/csv</Format>
+        <Description LanguageId="ISO639-3:eng">Final Squib</Description>
+      </WrittenResource>
+      <WrittenResource>
+        <ResourceLink>runs/repair_repair_v3_t0.8_s1_101013.csv, runs/repair_repair_v3_t0.8_s2_101335.csv, runs/repair_repair_v3_t0.8_s3_101654.csv</ResourceLink>
+        <Date>2026-12-21</Date>
+        <Type>LLM Annotation</Type>
+        <Format>text/csv</Format>
+        <Description LanguageId="ISO639-3:eng">Final Squib</Description>
+      </WrittenResource>
+      <WrittenResource>
+        <ResourceLink>runs/log.csv</ResourceLink>
+        <Date>2026-12-21</Date>
+        <Type>Evaluation Output</Type>
+        <Format>text/csv</Format>
+        <Description LanguageId="ISO639-3:eng">Final Squib</Description>
+      </WrittenResource>
+      <WrittenResource>
+        <ResourceLink>prompts/</ResourceLink>
+        <Date>2026-12-21</Date>
+        <Type>Prompt Log</Type>
+        <Format>text/plain</Format>
+        <Description LanguageId="ISO639-3:eng">Final Squib</Description>
+      </WrittenResource>
+      <WrittenResource>
+        <ResourceLink>da_all_annotators.csv, repair_all_annotators.csv</ResourceLink>
+        <Date>2026-12-21
