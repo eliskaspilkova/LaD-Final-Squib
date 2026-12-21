@@ -1,0 +1,60 @@
+CORPUS STATISTICS
+Dialogue act file: C:/Users/elisk/OneDrive/Desktop/A3/A2dialogueactsminecleaned.txt
+Repair file:       C:/Users/elisk/OneDrive/Desktop/A3/A2repairmine.txt
+
+1. SIZE
+Utterances: 64  (Ella: 34, Eddie: 30)
+Recording length (end of last annotation): 183.468 s
+
+2. WORD TOKENS AND TYPES (lowercase, no pauses, inbreaths, unintelligible stretches, laughter)
+Ella: 219 tokens, 123 types, 8 laughter particles left out
+Eddie: 250 tokens, 129 types, 2 laughter particles left out
+Total: 469 tokens, 198 types
+Share of tokens: Ella 47%, Eddie 53%
+Mean utterance length: 7.33 tokens
+Most frequent word forms: you (25), i (21), the (16), like (14), to (12), that (11), yeah (11), and (9), it (8), know (7), not (6), were (6), what (6), but (6), ehm (6)
+Filled pauses: ehm 6, umm 3, uhm 2, um 2, uhmm 1, eh 1  -> total 15
+
+3. DIALOGUE ACT LABELS (standard spelling)
+All: STATEMENT 23, OTHER 19, ACKNOWLEDGEMENT / BACKCHANNEL 9, REPAIR / CLARIFICATION 4, DIRECTIVE / REQUEST 3, ANSWER 2, EXPRESSIVE / EMOTIVE 2, QUESTION 2
+Ella: STATEMENT 12, OTHER 10, ACKNOWLEDGEMENT / BACKCHANNEL 4, EXPRESSIVE / EMOTIVE 2, DIRECTIVE / REQUEST 2, QUESTION 2, ANSWER 1, REPAIR / CLARIFICATION 1
+Eddie: STATEMENT 11, OTHER 9, ACKNOWLEDGEMENT / BACKCHANNEL 5, REPAIR / CLARIFICATION 3, DIRECTIVE / REQUEST 1, ANSWER 1
+
+4. REPAIR LABELS
+All: X 42, REPETITION 3, REPLACEMENT 7, SEARCHING 10, MARKING 2  -> 22 utterances with a repair label, 20 of them self-repairs
+Ella: X 24, REPETITION 1, REPLACEMENT 2, SEARCHING 5, MARKING 2  -> 10 utterances with a repair label, 8 of them self-repairs
+Eddie: X 18, REPETITION 2, REPLACEMENT 5, SEARCHING 5, MARKING 0  -> 12 utterances with a repair label, 12 of them self-repairs
+
+5. TURNS (a turn = consecutive utterances of one speaker, ordered by begin time)
+Turns: 44  (Ella: 22, Eddie: 22)
+Number of utterances per turn: 1 utt. -> 29 turn(s), 2 utt. -> 11 turn(s), 3 utt. -> 3 turn(s), 4 utt. -> 1 turn(s)
+Turns with a self-repair: 18  (Ella: 7, Eddie: 11)
+Turns with MARKING: 2
+Self-repair turns in detail:
+  turn 2, Ella, starts at 8.2 s: REPETITION, SEARCHING
+  turn 5, Eddie, starts at 47.93 s: REPLACEMENT
+  turn 8, Ella, starts at 60.54 s: SEARCHING
+  turn 9, Eddie, starts at 68.48 s: REPLACEMENT
+  turn 10, Ella, starts at 77.52 s: SEARCHING
+  turn 12, Ella, starts at 84.13 s: REPLACEMENT
+  turn 13, Eddie, starts at 86.34 s: SEARCHING
+  turn 17, Eddie, starts at 94.44 s: SEARCHING
+  turn 21, Eddie, starts at 108.49 s: SEARCHING
+  turn 22, Ella, starts at 117.54 s: SEARCHING
+  turn 25, Eddie, starts at 122.14 s: REPLACEMENT
+  turn 33, Eddie, starts at 134.26 s: REPETITION
+  turn 34, Ella, starts at 142.9 s: SEARCHING
+  turn 35, Eddie, starts at 150.12 s: REPLACEMENT, SEARCHING
+  turn 37, Eddie, starts at 163.89 s: SEARCHING
+  turn 41, Eddie, starts at 170.32 s: REPLACEMENT
+  turn 42, Ella, starts at 173.25 s: REPLACEMENT
+  turn 43, Eddie, starts at 179.12 s: REPETITION
+
+6. OVERLAP
+Utterances with square brackets in the transcription: 18
+Speaker changes between consecutive utterances: 43
+  of which the next speaker begins before the previous utterance has ended: 12 (28%)
+
+7. CHECKS
+Dialogue act labels that were respelled: ' ACKNOWLEDGEMENTBACKCHANNEL', 'ACKNOWLEDGEMENTBACKCHANNEL', 'DIRECTIVEREQUEST', 'DIRECTIVEREQUEST ', 'EXPRESSIVEEMOTIVE', 'OTHER ', 'QUESTION  ', 'REPAIRCLARIFICATION'
+No problems found.
